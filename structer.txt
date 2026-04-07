@@ -1,0 +1,55 @@
+furniture-house/
+│
+├── index.php
+├── category.php
+├── product.php
+├── custom.php
+├── gallery.php
+├── about.php
+├── contact.php
+├── cart.php
+├── checkout.php
+├── profile.php
+│
+├── login.php
+├── register.php
+├── logout.php
+│
+├── admin/
+│   ├── login.php                🔐 Admin Login
+│   ├── dashboard.php
+│   │
+│   ├── add-product.php         ➕ Add Product
+│   ├── edit-product.php        ✏️ Edit Product
+│   ├── delete-product.php      ❌ Delete Product
+│   ├── manage-products.php     📦 View Products
+│   │
+│   ├── manage-orders.php
+│   ├── manage-users.php
+│   ├── analytics.php
+│
+├── includes/
+│   ├── db.php
+│   ├── header.php
+│   ├── footer.php
+│   ├── auth.php
+│   ├── admin-auth.php          🔐 Admin Security
+│   ├── functions.php
+│
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── admin.css
+│   │
+│   ├── js/
+│   │   ├── script.js
+│   │   ├── admin.js
+│   │
+│   ├── images/
+│
+├── uploads/                   📁 Product Images
+│
+├── database/
+│   └── furniture.sql
+│
+└── README.md
